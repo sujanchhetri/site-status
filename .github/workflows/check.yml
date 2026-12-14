@@ -1,0 +1,29 @@
+name: Build check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Type-check and compile TypeScript
+        run: |
+          npm ci
+          npm run build
+      - name: Compiled JS is committed and current
+        run: git diff --exit-code -- assets/js
+
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Validate data and confirm index.html is up to date
+        run: cargo run --release -- --check
+      - name: Unit tests, and the probe still compiles
+        run: cargo test --release --features probe

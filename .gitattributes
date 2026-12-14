@@ -1,0 +1,3 @@
+# Built files: keep them out of GitHub's language stats so the real sources show
+index.html linguist-generated=true
+assets/js/** linguist-generated=true

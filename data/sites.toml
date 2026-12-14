@@ -1,0 +1,64 @@
+# Sites the probe checks every 15 minutes.
+#
+#   id    stable slug; the history lives in data/history/<id>.json (don't rename it
+#         once data exists, or the history starts again)
+#   name  what the page shows
+#   url   full https:// address the probe fetches
+#   group heading the site is filed under (and a filter on the page)
+#   note  optional one-liner under the name
+#   tls   optional; check the certificate's expiry. Defaults to true for custom
+#         domains and false for *.github.io, where GitHub renews the certificate.
+
+[[site]]
+id = "najusdigital"
+name = "najusdigital.com"
+url = "https://najusdigital.com/"
+group = "Custom domains"
+note = "Najus Digital, freelance studio"
+
+[[site]]
+id = "playprintgrow"
+name = "playprintgrow.com"
+url = "https://playprintgrow.com/"
+group = "Custom domains"
+
+[[site]]
+id = "blogue"
+name = "blogue.tech"
+url = "https://blogue.tech/"
+group = "Custom domains"
+
+[[site]]
+id = "doomsday-watch-tree"
+name = "doomsday-watch-tree"
+url = "https://sujanchhetri.github.io/doomsday-watch-tree/"
+group = "GitHub Pages"
+note = "Road to Avengers: Doomsday watch tree"
+
+[[site]]
+id = "game-of-the-year-timeline"
+name = "game-of-the-year-timeline"
+url = "https://sujanchhetri.github.io/game-of-the-year-timeline/"
+group = "GitHub Pages"
+note = "Game of the Year: every winner"
+
+[[site]]
+id = "anime-watch-order"
+name = "anime-watch-order"
+url = "https://sujanchhetri.github.io/anime-watch-order/"
+group = "GitHub Pages"
+note = "Anime watch order"
+
+[[site]]
+id = "nepal-dynasties"
+name = "nepal-dynasties"
+url = "https://sujanchhetri.github.io/nepal-dynasties/"
+group = "GitHub Pages"
+note = "Dynasties of Nepal"
+
+[[site]]
+id = "nepal-cricket-journey"
+name = "nepal-cricket-journey"
+url = "https://sujanchhetri.github.io/nepal-cricket-journey/"
+group = "GitHub Pages"
+note = "The Rhinos' Journey: Nepal cricket timeline"

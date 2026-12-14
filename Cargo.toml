@@ -1,0 +1,35 @@
+[package]
+name = "site-status"
+version = "1.0.0"
+edition = "2021"
+description = "Uptime status page for Sujan Chhetri's websites: a probe that records checks and a builder that renders index.html"
+license = "MIT"
+repository = "https://github.com/sujanchhetri/site-status"
+publish = false
+default-run = "site-status"
+
+[features]
+# The network probe pulls in an HTTP client and TLS stack. Keeping it behind a
+# feature means the page builder (and CI's --check) compile in seconds.
+probe = ["dep:ureq", "dep:rustls", "dep:webpki-roots", "dep:x509-parser"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+ureq = { version = "2", optional = true, default-features = false, features = ["tls"] }
+rustls = { version = "0.23", optional = true, default-features = false, features = ["ring", "std", "tls12", "logging"] }
+webpki-roots = { version = "0.26", optional = true }
+x509-parser = { version = "0.16", optional = true }
+
+[[bin]]
+name = "site-status"
+path = "src/main.rs"
+
+[[bin]]
+name = "probe"
+path = "src/bin/probe.rs"
+required-features = ["probe"]
+
+[profile.release]
+strip = true

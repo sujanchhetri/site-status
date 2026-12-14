@@ -1,0 +1,61 @@
+name: Probe
+
+# GitHub Actions as a free cron: check every site, record the result, rebuild
+# the page and commit it. GitHub Pages then serves the new index.html.
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never run two probes at once; a late one waits rather than racing the push.
+concurrency:
+  group: probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Check every site
+        run: cargo run --release --features probe --bin probe
+
+      - name: Rebuild the page
+        run: cargo run --release
+
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history index.html
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git commit -q -m "probe: $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
+          # If someone pushed meanwhile, keep their commit, put our history
+          # files on top of it, rebuild the page and try again.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "Push rejected (attempt $attempt); rebasing onto the latest main."
+            tmp=$(mktemp -d)
+            cp -r data/history "$tmp/"
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            rm -rf data/history && cp -r "$tmp/history" data/history
+            cargo run --release
+            git add data/history index.html
+            git diff --cached --quiet && exit 0
+            git commit -q -m "probe: $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
+            sleep $((attempt * 5))
+          done
+          echo "Could not push after 3 attempts." >&2
+          exit 1

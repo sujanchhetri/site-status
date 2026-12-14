@@ -1,0 +1,16 @@
+{
+  "name": "site-status",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Front-end scripts for the site-status uptime page",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}
