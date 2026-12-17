@@ -37,6 +37,13 @@
       "ok": true,
       "status": 200,
       "ms": 406
+    },
+    {
+      "t": 1797535393,
+      "ok": false,
+      "status": 0,
+      "ms": 22536,
+      "err": "Connection failed"
     }
   ],
   "days": [
@@ -49,7 +56,15 @@
       "max_ms": 395
     }
   ],
-  "incidents": [],
+  "incidents": [
+    {
+      "start": 1797535393,
+      "end": null,
+      "last": 1797535393,
+      "checks": 1,
+      "reason": "Connection failed"
+    }
+  ],
   "tls": {
     "expires": 1800419243,
     "checked": 1797518683,
