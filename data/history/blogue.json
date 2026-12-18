@@ -39,6 +39,12 @@
       "status": 0,
       "ms": 22529,
       "err": "Connection failed"
+    },
+    {
+      "t": 1797578977,
+      "ok": true,
+      "status": 200,
+      "ms": 363
     }
   ],
   "days": [
@@ -69,7 +75,7 @@
     },
     {
       "start": 1797558768,
-      "end": null,
+      "end": 1797578977,
       "last": 1797558768,
       "checks": 1,
       "reason": "Connection failed"
@@ -77,7 +83,7 @@
   ],
   "tls": {
     "expires": 1801775686,
-    "checked": 1797548143,
+    "checked": 1797578977,
     "issuer": "Let's Encrypt"
   }
 }
