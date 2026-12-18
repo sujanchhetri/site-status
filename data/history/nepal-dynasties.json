@@ -3,24 +3,6 @@
   "url": "https://sujanchhetri.github.io/nepal-dynasties/",
   "checks": [
     {
-      "t": 1797381885,
-      "ok": true,
-      "status": 200,
-      "ms": 176
-    },
-    {
-      "t": 1797422224,
-      "ok": true,
-      "status": 200,
-      "ms": 161
-    },
-    {
-      "t": 1797453688,
-      "ok": true,
-      "status": 200,
-      "ms": 133
-    },
-    {
       "t": 1797471429,
       "ok": true,
       "status": 200,
@@ -49,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 73
+    },
+    {
+      "t": 1797558768,
+      "ok": true,
+      "status": 200,
+      "ms": 99
     }
   ],
   "days": [
@@ -59,6 +47,14 @@
       "avg_ms": 327,
       "min_ms": 327,
       "max_ms": 327
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 3,
+      "ok": 3,
+      "avg_ms": 156,
+      "min_ms": 133,
+      "max_ms": 176
     }
   ],
   "incidents": [],

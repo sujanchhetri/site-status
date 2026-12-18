@@ -3,24 +3,6 @@
   "url": "https://sujanchhetri.github.io/doomsday-watch-tree/",
   "checks": [
     {
-      "t": 1797381885,
-      "ok": true,
-      "status": 200,
-      "ms": 174
-    },
-    {
-      "t": 1797422224,
-      "ok": true,
-      "status": 200,
-      "ms": 99
-    },
-    {
-      "t": 1797453688,
-      "ok": true,
-      "status": 200,
-      "ms": 142
-    },
-    {
       "t": 1797471429,
       "ok": true,
       "status": 200,
@@ -49,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 60
+    },
+    {
+      "t": 1797558768,
+      "ok": true,
+      "status": 200,
+      "ms": 64
     }
   ],
   "days": [
@@ -59,6 +47,14 @@
       "avg_ms": 245,
       "min_ms": 245,
       "max_ms": 245
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 3,
+      "ok": 3,
+      "avg_ms": 138,
+      "min_ms": 99,
+      "max_ms": 174
     }
   ],
   "incidents": [],

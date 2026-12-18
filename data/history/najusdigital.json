@@ -3,24 +3,6 @@
   "url": "https://najusdigital.com/",
   "checks": [
     {
-      "t": 1797381885,
-      "ok": true,
-      "status": 200,
-      "ms": 146
-    },
-    {
-      "t": 1797422224,
-      "ok": true,
-      "status": 200,
-      "ms": 208
-    },
-    {
-      "t": 1797453688,
-      "ok": true,
-      "status": 200,
-      "ms": 2621
-    },
-    {
       "t": 1797471429,
       "ok": true,
       "status": 200,
@@ -50,6 +32,13 @@
       "ok": true,
       "status": 200,
       "ms": 137
+    },
+    {
+      "t": 1797558768,
+      "ok": false,
+      "status": 0,
+      "ms": 22525,
+      "err": "Connection failed"
     }
   ],
   "days": [
@@ -60,6 +49,14 @@
       "avg_ms": 1766,
       "min_ms": 1766,
       "max_ms": 1766
+    },
+    {
+      "date": "2026-12-16",
+      "checks": 3,
+      "ok": 3,
+      "avg_ms": 991,
+      "min_ms": 146,
+      "max_ms": 2621
     }
   ],
   "incidents": [
@@ -67,6 +64,13 @@
       "start": 1797535393,
       "end": 1797548143,
       "last": 1797535393,
+      "checks": 1,
+      "reason": "Connection failed"
+    },
+    {
+      "start": 1797558768,
+      "end": null,
+      "last": 1797558768,
       "checks": 1,
       "reason": "Connection failed"
     }
