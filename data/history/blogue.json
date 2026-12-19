@@ -3,37 +3,6 @@
   "url": "https://blogue.tech/",
   "checks": [
     {
-      "t": 1797471429,
-      "ok": true,
-      "status": 200,
-      "ms": 387
-    },
-    {
-      "t": 1797493521,
-      "ok": true,
-      "status": 200,
-      "ms": 353
-    },
-    {
-      "t": 1797518683,
-      "ok": true,
-      "status": 200,
-      "ms": 435
-    },
-    {
-      "t": 1797535393,
-      "ok": false,
-      "status": 0,
-      "ms": 22529,
-      "err": "Connection failed"
-    },
-    {
-      "t": 1797548143,
-      "ok": true,
-      "status": 200,
-      "ms": 136
-    },
-    {
       "t": 1797558768,
       "ok": false,
       "status": 0,
@@ -63,6 +32,12 @@
       "ok": true,
       "status": 200,
       "ms": 150
+    },
+    {
+      "t": 1797642997,
+      "ok": true,
+      "status": 200,
+      "ms": 65
     }
   ],
   "days": [
@@ -81,6 +56,14 @@
       "avg_ms": 172,
       "min_ms": 53,
       "max_ms": 282
+    },
+    {
+      "date": "2026-12-17",
+      "checks": 5,
+      "ok": 4,
+      "avg_ms": 327,
+      "min_ms": 136,
+      "max_ms": 435
     }
   ],
   "incidents": [
@@ -101,7 +84,7 @@
   ],
   "tls": {
     "expires": 1801775686,
-    "checked": 1797633224,
+    "checked": 1797642997,
     "issuer": "Let's Encrypt"
   }
 }

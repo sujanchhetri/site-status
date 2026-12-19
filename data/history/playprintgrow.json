@@ -3,37 +3,6 @@
   "url": "https://playprintgrow.com/",
   "checks": [
     {
-      "t": 1797471429,
-      "ok": true,
-      "status": 200,
-      "ms": 411
-    },
-    {
-      "t": 1797493521,
-      "ok": true,
-      "status": 200,
-      "ms": 359
-    },
-    {
-      "t": 1797518683,
-      "ok": true,
-      "status": 200,
-      "ms": 406
-    },
-    {
-      "t": 1797535393,
-      "ok": false,
-      "status": 0,
-      "ms": 22536,
-      "err": "Connection failed"
-    },
-    {
-      "t": 1797548143,
-      "ok": true,
-      "status": 200,
-      "ms": 153
-    },
-    {
       "t": 1797558768,
       "ok": false,
       "status": 0,
@@ -63,6 +32,12 @@
       "ok": true,
       "status": 200,
       "ms": 148
+    },
+    {
+      "t": 1797642997,
+      "ok": true,
+      "status": 200,
+      "ms": 202
     }
   ],
   "days": [
@@ -81,6 +56,14 @@
       "avg_ms": 222,
       "min_ms": 133,
       "max_ms": 288
+    },
+    {
+      "date": "2026-12-17",
+      "checks": 5,
+      "ok": 4,
+      "avg_ms": 332,
+      "min_ms": 153,
+      "max_ms": 411
     }
   ],
   "incidents": [
@@ -101,7 +84,7 @@
   ],
   "tls": {
     "expires": 1800419243,
-    "checked": 1797633224,
+    "checked": 1797642997,
     "issuer": "Let's Encrypt"
   }
 }
