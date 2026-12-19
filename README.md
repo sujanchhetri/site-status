@@ -4,7 +4,7 @@
 
 **Uptime for Sujan Chhetri's websites, checked every 15 minutes by GitHub Actions and published as a terminal-style status page.**
 
-[![Live site](https://img.shields.io/badge/live-sujanchhetri.github.io%2Fsite--status-3dff9a?style=for-the-badge&labelColor=0d1218)](https://sujanchhetri.github.io/site-status/)
+[![Live site](https://img.shields.io/badge/live-sujan.najusdigital.com%2Fsite--status-3dff9a?style=for-the-badge&labelColor=0d1218)](https://sujan.najusdigital.com/site-status/)
 
 ![Rust](https://img.shields.io/badge/Rust-probe%20%2B%20builder-000?logo=rust)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
@@ -22,14 +22,14 @@
 | Group | Sites |
 | --- | --- |
 | Custom domains | [najusdigital.com](https://najusdigital.com/), [playprintgrow.com](https://playprintgrow.com/), [blogue.tech](https://blogue.tech/) |
-| GitHub Pages | [doomsday-watch-tree](https://sujanchhetri.github.io/doomsday-watch-tree/), [game-of-the-year-timeline](https://sujanchhetri.github.io/game-of-the-year-timeline/), [anime-watch-order](https://sujanchhetri.github.io/anime-watch-order/), [nepal-dynasties](https://sujanchhetri.github.io/nepal-dynasties/), [nepal-cricket-journey](https://sujanchhetri.github.io/nepal-cricket-journey/) |
+| GitHub Pages (on sujan.najusdigital.com) | [portfolio](https://sujan.najusdigital.com/), [doomsday-watch-tree](https://sujan.najusdigital.com/doomsday-watch-tree/), [game-of-the-year-timeline](https://sujan.najusdigital.com/game-of-the-year-timeline/), [anime-watch-order](https://sujan.najusdigital.com/anime-watch-order/), [nepal-dynasties](https://sujan.najusdigital.com/nepal-dynasties/), [nepal-cricket-journey](https://sujan.najusdigital.com/nepal-cricket-journey/) |
 
 ## What's on the page
 
 - **A big overall banner** that says *All systems operational*, *Partial outage* or *Major outage*, and recolours the whole page to match. Before the first probe it says *Collecting data*.
 - **90-day uptime bars** for every site, one bar per UTC day. Hover, tap, or use ← → on a focused strip to see the day's uptime %, checks and average latency. Phones show the last 30 days.
 - **Response-time sparklines** for the last 48 hours, with failed checks marked in red.
-- **SSL expiry chips** for custom domains, which count down live and turn amber under 21 days and red under 7.
+- **SSL expiry chips** for every site on a custom domain (including sujan.najusdigital.com), which count down live and turn amber under 21 days and red under 7.
 - **An incident log** built from runs of failed checks: when it started, how long it lasted, why, and whether it's still going.
 - **Live "last checked x min ago"** labels and a warning if the probe hasn't reported for 45 minutes.
 - **Auto-refresh every 5 minutes**, with a countdown ring, pause/resume and refresh-now (or press <kbd>R</kbd>). It only swaps the board when the data changed, and keeps your filter and sort.

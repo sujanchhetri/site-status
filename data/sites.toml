@@ -8,6 +8,9 @@
 #   note  optional one-liner under the name
 #   tls   optional; check the certificate's expiry. Defaults to true for custom
 #         domains and false for *.github.io, where GitHub renews the certificate.
+#
+# The GitHub Pages sites are checked at sujan.najusdigital.com, the custom
+# domain they're served from; their old *.github.io addresses only redirect there.
 
 [[site]]
 id = "najusdigital"
@@ -27,6 +30,13 @@ id = "blogue"
 name = "blogue.tech"
 url = "https://blogue.tech/"
 group = "Custom domains"
+
+[[site]]
+id = "portfolio"
+name = "sujan.najusdigital.com"
+url = "https://sujan.najusdigital.com/"
+group = "GitHub Pages"
+note = "Portfolio"
 
 [[site]]
 id = "doomsday-watch-tree"
