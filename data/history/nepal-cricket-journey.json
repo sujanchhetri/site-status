@@ -3,36 +3,6 @@
   "url": "https://sujan.najusdigital.com/nepal-cricket-journey/",
   "checks": [
     {
-      "t": 1797558768,
-      "ok": true,
-      "status": 200,
-      "ms": 60
-    },
-    {
-      "t": 1797578977,
-      "ok": true,
-      "status": 200,
-      "ms": 170
-    },
-    {
-      "t": 1797603288,
-      "ok": true,
-      "status": 200,
-      "ms": 241
-    },
-    {
-      "t": 1797620169,
-      "ok": true,
-      "status": 200,
-      "ms": 890
-    },
-    {
-      "t": 1797633224,
-      "ok": true,
-      "status": 200,
-      "ms": 122
-    },
-    {
       "t": 1797642997,
       "ok": true,
       "status": 200,
@@ -73,6 +43,12 @@
       "ok": true,
       "status": 200,
       "ms": 358
+    },
+    {
+      "t": 1797731770,
+      "ok": true,
+      "status": 200,
+      "ms": 493
     }
   ],
   "days": [
@@ -99,12 +75,20 @@
       "avg_ms": 205,
       "min_ms": 176,
       "max_ms": 235
+    },
+    {
+      "date": "2026-12-18",
+      "checks": 5,
+      "ok": 5,
+      "avg_ms": 296,
+      "min_ms": 60,
+      "max_ms": 890
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1797722100,
+    "checked": 1797731770,
     "issuer": "Let's Encrypt"
   }
 }

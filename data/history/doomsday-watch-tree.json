@@ -3,36 +3,6 @@
   "url": "https://sujan.najusdigital.com/doomsday-watch-tree/",
   "checks": [
     {
-      "t": 1797558768,
-      "ok": true,
-      "status": 200,
-      "ms": 64
-    },
-    {
-      "t": 1797578977,
-      "ok": true,
-      "status": 200,
-      "ms": 126
-    },
-    {
-      "t": 1797603288,
-      "ok": true,
-      "status": 200,
-      "ms": 180
-    },
-    {
-      "t": 1797620169,
-      "ok": true,
-      "status": 200,
-      "ms": 118
-    },
-    {
-      "t": 1797633224,
-      "ok": true,
-      "status": 200,
-      "ms": 88
-    },
-    {
       "t": 1797642997,
       "ok": true,
       "status": 200,
@@ -73,6 +43,12 @@
       "ok": true,
       "status": 200,
       "ms": 290
+    },
+    {
+      "t": 1797731770,
+      "ok": true,
+      "status": 200,
+      "ms": 498
     }
   ],
   "days": [
@@ -99,12 +75,20 @@
       "avg_ms": 136,
       "min_ms": 60,
       "max_ms": 175
+    },
+    {
+      "date": "2026-12-18",
+      "checks": 5,
+      "ok": 5,
+      "avg_ms": 115,
+      "min_ms": 64,
+      "max_ms": 180
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1797722100,
+    "checked": 1797731770,
     "issuer": "Let's Encrypt"
   }
 }
