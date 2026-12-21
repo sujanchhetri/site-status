@@ -3,48 +3,6 @@
   "url": "https://najusdigital.com/",
   "checks": [
     {
-      "t": 1797642997,
-      "ok": true,
-      "status": 200,
-      "ms": 1740
-    },
-    {
-      "t": 1797644458,
-      "ok": true,
-      "status": 200,
-      "ms": 384
-    },
-    {
-      "t": 1797663472,
-      "ok": true,
-      "status": 200,
-      "ms": 232
-    },
-    {
-      "t": 1797684938,
-      "ok": true,
-      "status": 200,
-      "ms": 347
-    },
-    {
-      "t": 1797701076,
-      "ok": true,
-      "status": 200,
-      "ms": 356
-    },
-    {
-      "t": 1797711871,
-      "ok": true,
-      "status": 200,
-      "ms": 302
-    },
-    {
-      "t": 1797722100,
-      "ok": true,
-      "status": 200,
-      "ms": 80
-    },
-    {
       "t": 1797731770,
       "ok": true,
       "status": 200,
@@ -74,6 +32,12 @@
       "ok": true,
       "status": 200,
       "ms": 291
+    },
+    {
+      "t": 1797811429,
+      "ok": true,
+      "status": 200,
+      "ms": 250
     }
   ],
   "days": [
@@ -108,6 +72,14 @@
       "avg_ms": 272,
       "min_ms": 167,
       "max_ms": 342
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 7,
+      "ok": 7,
+      "avg_ms": 491,
+      "min_ms": 80,
+      "max_ms": 1740
     }
   ],
   "incidents": [
@@ -135,7 +107,7 @@
   ],
   "tls": {
     "expires": 1804956871,
-    "checked": 1797800180,
+    "checked": 1797811429,
     "issuer": "Let's Encrypt"
   }
 }

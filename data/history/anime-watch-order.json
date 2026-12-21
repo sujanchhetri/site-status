@@ -3,48 +3,6 @@
   "url": "https://sujan.najusdigital.com/anime-watch-order/",
   "checks": [
     {
-      "t": 1797642997,
-      "ok": true,
-      "status": 200,
-      "ms": 260
-    },
-    {
-      "t": 1797644458,
-      "ok": true,
-      "status": 200,
-      "ms": 250
-    },
-    {
-      "t": 1797663472,
-      "ok": true,
-      "status": 200,
-      "ms": 220
-    },
-    {
-      "t": 1797684938,
-      "ok": true,
-      "status": 200,
-      "ms": 222
-    },
-    {
-      "t": 1797701076,
-      "ok": true,
-      "status": 200,
-      "ms": 240
-    },
-    {
-      "t": 1797711871,
-      "ok": true,
-      "status": 200,
-      "ms": 250
-    },
-    {
-      "t": 1797722100,
-      "ok": true,
-      "status": 200,
-      "ms": 286
-    },
-    {
       "t": 1797731770,
       "ok": true,
       "status": 200,
@@ -73,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 280
+    },
+    {
+      "t": 1797811429,
+      "ok": true,
+      "status": 200,
+      "ms": 738
     }
   ],
   "days": [
@@ -107,12 +71,20 @@
       "avg_ms": 138,
       "min_ms": 59,
       "max_ms": 277
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 7,
+      "ok": 7,
+      "avg_ms": 246,
+      "min_ms": 220,
+      "max_ms": 286
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1797800180,
+    "checked": 1797811429,
     "issuer": "Let's Encrypt"
   }
 }

@@ -3,48 +3,6 @@
   "url": "https://sujan.najusdigital.com/nepal-cricket-journey/",
   "checks": [
     {
-      "t": 1797642997,
-      "ok": true,
-      "status": 200,
-      "ms": 232
-    },
-    {
-      "t": 1797644458,
-      "ok": true,
-      "status": 200,
-      "ms": 266
-    },
-    {
-      "t": 1797663472,
-      "ok": true,
-      "status": 200,
-      "ms": 267
-    },
-    {
-      "t": 1797684938,
-      "ok": true,
-      "status": 200,
-      "ms": 237
-    },
-    {
-      "t": 1797701076,
-      "ok": true,
-      "status": 200,
-      "ms": 245
-    },
-    {
-      "t": 1797711871,
-      "ok": true,
-      "status": 200,
-      "ms": 248
-    },
-    {
-      "t": 1797722100,
-      "ok": true,
-      "status": 200,
-      "ms": 358
-    },
-    {
       "t": 1797731770,
       "ok": true,
       "status": 200,
@@ -73,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 234
+    },
+    {
+      "t": 1797811429,
+      "ok": true,
+      "status": 200,
+      "ms": 870
     }
   ],
   "days": [
@@ -107,12 +71,20 @@
       "avg_ms": 296,
       "min_ms": 60,
       "max_ms": 890
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 7,
+      "ok": 7,
+      "avg_ms": 264,
+      "min_ms": 232,
+      "max_ms": 358
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1797800180,
+    "checked": 1797811429,
     "issuer": "Let's Encrypt"
   }
 }

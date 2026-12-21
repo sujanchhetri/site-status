@@ -3,48 +3,6 @@
   "url": "https://sujan.najusdigital.com/nepal-dynasties/",
   "checks": [
     {
-      "t": 1797642997,
-      "ok": true,
-      "status": 200,
-      "ms": 249
-    },
-    {
-      "t": 1797644458,
-      "ok": true,
-      "status": 200,
-      "ms": 247
-    },
-    {
-      "t": 1797663472,
-      "ok": true,
-      "status": 200,
-      "ms": 216
-    },
-    {
-      "t": 1797684938,
-      "ok": true,
-      "status": 200,
-      "ms": 234
-    },
-    {
-      "t": 1797701076,
-      "ok": true,
-      "status": 200,
-      "ms": 244
-    },
-    {
-      "t": 1797711871,
-      "ok": true,
-      "status": 200,
-      "ms": 248
-    },
-    {
-      "t": 1797722100,
-      "ok": true,
-      "status": 200,
-      "ms": 307
-    },
-    {
       "t": 1797731770,
       "ok": true,
       "status": 200,
@@ -73,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 278
+    },
+    {
+      "t": 1797811429,
+      "ok": true,
+      "status": 200,
+      "ms": 914
     }
   ],
   "days": [
@@ -107,12 +71,20 @@
       "avg_ms": 153,
       "min_ms": 64,
       "max_ms": 232
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 7,
+      "ok": 7,
+      "avg_ms": 249,
+      "min_ms": 216,
+      "max_ms": 307
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1797800180,
+    "checked": 1797811429,
     "issuer": "Let's Encrypt"
   }
 }

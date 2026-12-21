@@ -3,48 +3,6 @@
   "url": "https://blogue.tech/",
   "checks": [
     {
-      "t": 1797642997,
-      "ok": true,
-      "status": 200,
-      "ms": 65
-    },
-    {
-      "t": 1797644458,
-      "ok": true,
-      "status": 200,
-      "ms": 182
-    },
-    {
-      "t": 1797663472,
-      "ok": true,
-      "status": 200,
-      "ms": 339
-    },
-    {
-      "t": 1797684938,
-      "ok": true,
-      "status": 200,
-      "ms": 352
-    },
-    {
-      "t": 1797701076,
-      "ok": true,
-      "status": 200,
-      "ms": 374
-    },
-    {
-      "t": 1797711871,
-      "ok": true,
-      "status": 200,
-      "ms": 370
-    },
-    {
-      "t": 1797722100,
-      "ok": true,
-      "status": 200,
-      "ms": 54
-    },
-    {
       "t": 1797731770,
       "ok": true,
       "status": 200,
@@ -74,6 +32,12 @@
       "ok": true,
       "status": 200,
       "ms": 203
+    },
+    {
+      "t": 1797811429,
+      "ok": true,
+      "status": 200,
+      "ms": 367
     }
   ],
   "days": [
@@ -108,6 +72,14 @@
       "avg_ms": 262,
       "min_ms": 150,
       "max_ms": 363
+    },
+    {
+      "date": "2026-12-19",
+      "checks": 7,
+      "ok": 7,
+      "avg_ms": 248,
+      "min_ms": 54,
+      "max_ms": 374
     }
   ],
   "incidents": [
@@ -135,7 +107,7 @@
   ],
   "tls": {
     "expires": 1801775686,
-    "checked": 1797800180,
+    "checked": 1797811429,
     "issuer": "Let's Encrypt"
   }
 }
