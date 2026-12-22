@@ -3,37 +3,6 @@
   "url": "https://playprintgrow.com/",
   "checks": [
     {
-      "t": 1797731770,
-      "ok": true,
-      "status": 200,
-      "ms": 332
-    },
-    {
-      "t": 1797751552,
-      "ok": true,
-      "status": 200,
-      "ms": 361
-    },
-    {
-      "t": 1797773816,
-      "ok": false,
-      "status": 0,
-      "ms": 22528,
-      "err": "Connection failed"
-    },
-    {
-      "t": 1797789364,
-      "ok": true,
-      "status": 200,
-      "ms": 152
-    },
-    {
-      "t": 1797800180,
-      "ok": true,
-      "status": 200,
-      "ms": 328
-    },
-    {
       "t": 1797811429,
       "ok": true,
       "status": 200,
@@ -57,6 +26,13 @@
       "ok": true,
       "status": 200,
       "ms": 406
+    },
+    {
+      "t": 1797908230,
+      "ok": false,
+      "status": 0,
+      "ms": 22538,
+      "err": "Connection failed"
     }
   ],
   "days": [
@@ -99,6 +75,14 @@
       "avg_ms": 317,
       "min_ms": 202,
       "max_ms": 426
+    },
+    {
+      "date": "2026-12-20",
+      "checks": 5,
+      "ok": 4,
+      "avg_ms": 293,
+      "min_ms": 152,
+      "max_ms": 361
     }
   ],
   "incidents": [
@@ -127,6 +111,13 @@
       "start": 1797830816,
       "end": 1797859448,
       "last": 1797830816,
+      "checks": 1,
+      "reason": "Connection failed"
+    },
+    {
+      "start": 1797908230,
+      "end": null,
+      "last": 1797908230,
       "checks": 1,
       "reason": "Connection failed"
     }
