@@ -3,30 +3,6 @@
   "url": "https://sujan.najusdigital.com/",
   "checks": [
     {
-      "t": 1797908230,
-      "ok": true,
-      "status": 200,
-      "ms": 492
-    },
-    {
-      "t": 1797932687,
-      "ok": true,
-      "status": 200,
-      "ms": 205
-    },
-    {
-      "t": 1797959756,
-      "ok": true,
-      "status": 200,
-      "ms": 285
-    },
-    {
-      "t": 1797977740,
-      "ok": true,
-      "status": 200,
-      "ms": 335
-    },
-    {
       "t": 1797992590,
       "ok": true,
       "status": 200,
@@ -49,6 +25,12 @@
       "ok": true,
       "status": 200,
       "ms": 204
+    },
+    {
+      "t": 1798076252,
+      "ok": true,
+      "status": 200,
+      "ms": 361
     }
   ],
   "days": [
@@ -75,12 +57,20 @@
       "avg_ms": 275,
       "min_ms": 211,
       "max_ms": 362
+    },
+    {
+      "date": "2026-12-22",
+      "checks": 4,
+      "ok": 4,
+      "avg_ms": 329,
+      "min_ms": 205,
+      "max_ms": 492
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1798060790,
+    "checked": 1798076252,
     "issuer": "Let's Encrypt"
   }
 }

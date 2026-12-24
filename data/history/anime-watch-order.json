@@ -3,30 +3,6 @@
   "url": "https://sujan.najusdigital.com/anime-watch-order/",
   "checks": [
     {
-      "t": 1797908230,
-      "ok": true,
-      "status": 200,
-      "ms": 250
-    },
-    {
-      "t": 1797932687,
-      "ok": true,
-      "status": 200,
-      "ms": 214
-    },
-    {
-      "t": 1797959756,
-      "ok": true,
-      "status": 200,
-      "ms": 263
-    },
-    {
-      "t": 1797977740,
-      "ok": true,
-      "status": 200,
-      "ms": 267
-    },
-    {
       "t": 1797992590,
       "ok": true,
       "status": 200,
@@ -49,6 +25,12 @@
       "ok": true,
       "status": 200,
       "ms": 238
+    },
+    {
+      "t": 1798076252,
+      "ok": true,
+      "status": 200,
+      "ms": 317
     }
   ],
   "days": [
@@ -107,12 +89,20 @@
       "avg_ms": 429,
       "min_ms": 261,
       "max_ms": 738
+    },
+    {
+      "date": "2026-12-22",
+      "checks": 4,
+      "ok": 4,
+      "avg_ms": 248,
+      "min_ms": 214,
+      "max_ms": 267
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1798060790,
+    "checked": 1798076252,
     "issuer": "Let's Encrypt"
   }
 }

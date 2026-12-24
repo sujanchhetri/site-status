@@ -3,32 +3,6 @@
   "url": "https://blogue.tech/",
   "checks": [
     {
-      "t": 1797908230,
-      "ok": false,
-      "status": 0,
-      "ms": 22533,
-      "err": "Connection failed"
-    },
-    {
-      "t": 1797932687,
-      "ok": true,
-      "status": 200,
-      "ms": 185
-    },
-    {
-      "t": 1797959756,
-      "ok": true,
-      "status": 200,
-      "ms": 367
-    },
-    {
-      "t": 1797977740,
-      "ok": false,
-      "status": 0,
-      "ms": 22534,
-      "err": "Connection failed"
-    },
-    {
       "t": 1797992590,
       "ok": true,
       "status": 200,
@@ -52,6 +26,12 @@
       "status": 0,
       "ms": 22533,
       "err": "Connection failed"
+    },
+    {
+      "t": 1798076252,
+      "ok": true,
+      "status": 200,
+      "ms": 347
     }
   ],
   "days": [
@@ -110,6 +90,14 @@
       "avg_ms": 352,
       "min_ms": 331,
       "max_ms": 367
+    },
+    {
+      "date": "2026-12-22",
+      "checks": 4,
+      "ok": 2,
+      "avg_ms": 276,
+      "min_ms": 185,
+      "max_ms": 367
     }
   ],
   "incidents": [
@@ -157,7 +145,7 @@
     },
     {
       "start": 1798060790,
-      "end": null,
+      "end": 1798076252,
       "last": 1798060790,
       "checks": 1,
       "reason": "Connection failed"
@@ -165,7 +153,7 @@
   ],
   "tls": {
     "expires": 1801775686,
-    "checked": 1798042410,
+    "checked": 1798076252,
     "issuer": "Let's Encrypt"
   }
 }
