@@ -31,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 349
+    },
+    {
+      "t": 1798098708,
+      "ok": true,
+      "status": 200,
+      "ms": 104
     }
   ],
   "days": [
@@ -102,7 +108,7 @@
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1798076252,
+    "checked": 1798098708,
     "issuer": "Let's Encrypt"
   }
 }
