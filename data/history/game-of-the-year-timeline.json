@@ -3,30 +3,6 @@
   "url": "https://sujan.najusdigital.com/game-of-the-year-timeline/",
   "checks": [
     {
-      "t": 1798076252,
-      "ok": true,
-      "status": 200,
-      "ms": 383
-    },
-    {
-      "t": 1798098708,
-      "ok": true,
-      "status": 200,
-      "ms": 125
-    },
-    {
-      "t": 1798125265,
-      "ok": true,
-      "status": 200,
-      "ms": 293
-    },
-    {
-      "t": 1798144750,
-      "ok": true,
-      "status": 200,
-      "ms": 282
-    },
-    {
       "t": 1798159500,
       "ok": true,
       "status": 200,
@@ -55,6 +31,12 @@
       "ok": true,
       "status": 200,
       "ms": 334
+    },
+    {
+      "t": 1798257398,
+      "ok": true,
+      "status": 200,
+      "ms": 164
     }
   ],
   "days": [
@@ -129,12 +111,20 @@
       "avg_ms": 272,
       "min_ms": 174,
       "max_ms": 479
+    },
+    {
+      "date": "2026-12-24",
+      "checks": 4,
+      "ok": 4,
+      "avg_ms": 270,
+      "min_ms": 125,
+      "max_ms": 383
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1798242976,
+    "checked": 1798257398,
     "issuer": "Let's Encrypt"
   }
 }
