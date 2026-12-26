@@ -56,6 +56,13 @@
       "ok": true,
       "status": 200,
       "ms": 104
+    },
+    {
+      "t": 1798329215,
+      "ok": false,
+      "status": 0,
+      "ms": 22532,
+      "err": "Connection failed"
     }
   ],
   "days": [
@@ -201,6 +208,13 @@
       "start": 1798209840,
       "end": 1798229447,
       "last": 1798209840,
+      "checks": 1,
+      "reason": "Connection failed"
+    },
+    {
+      "start": 1798329215,
+      "end": null,
+      "last": 1798329215,
       "checks": 1,
       "reason": "Connection failed"
     }
