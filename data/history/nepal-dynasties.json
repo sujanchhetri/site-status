@@ -3,30 +3,6 @@
   "url": "https://sujan.najusdigital.com/nepal-dynasties/",
   "checks": [
     {
-      "t": 1798511559,
-      "ok": true,
-      "status": 200,
-      "ms": 117
-    },
-    {
-      "t": 1798538387,
-      "ok": true,
-      "status": 200,
-      "ms": 510
-    },
-    {
-      "t": 1798566333,
-      "ok": true,
-      "status": 200,
-      "ms": 147
-    },
-    {
-      "t": 1798584971,
-      "ok": true,
-      "status": 200,
-      "ms": 244
-    },
-    {
       "t": 1798600244,
       "ok": true,
       "status": 200,
@@ -49,6 +25,12 @@
       "ok": true,
       "status": 200,
       "ms": 389
+    },
+    {
+      "t": 1798689164,
+      "ok": true,
+      "status": 200,
+      "ms": 277
     }
   ],
   "days": [
@@ -163,12 +145,20 @@
       "avg_ms": 218,
       "min_ms": 146,
       "max_ms": 312
+    },
+    {
+      "date": "2026-12-29",
+      "checks": 4,
+      "ok": 4,
+      "avg_ms": 254,
+      "min_ms": 117,
+      "max_ms": 510
     }
   ],
   "incidents": [],
   "tls": {
     "expires": 1805408217,
-    "checked": 1798673588,
+    "checked": 1798689164,
     "issuer": "Let's Encrypt"
   }
 }
